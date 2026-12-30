@@ -34,7 +34,7 @@
 
 ## 🚀 About Me
 
-Enthusiastic Computer Science student with strong technical skills, passionate about AI, continuous learning, and building impactful products.
+Enthusiastic Computer Science student with strong technical skills, passionate about AI, continuous learning, and building impactful products
 
 ---
 
